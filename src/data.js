@@ -1,0 +1,9 @@
+export const departments=['AI & DS','CSE','IT','ECE','EEE','Mechanical','Civil'];
+export const initialStudents=[
+{id:1,studentId:'STU-2026-1101',name:'Yadav',email:'yadav.1101@studenthub.edu',phone:'+1 (555) 410-1101',gender:'Male',dob:'2005-07-18',department:'AI & DS',year:'2nd Year',address:'Cambridge, MA',status:'Active',registered:'Dec 17, 2026'},
+{id:2,studentId:'STU-2026-1102',name:'Vihaan',email:'vihaan.1102@studenthub.edu',phone:'+1 (555) 410-1102',gender:'Male',dob:'2006-03-22',department:'CSE',year:'1st Year',address:'Cambridge, MA',status:'Active',registered:'Dec 16, 2026'},
+{id:3,studentId:'STU-2026-1103',name:'Tarika',email:'tarika.1103@studenthub.edu',phone:'+1 (555) 410-1103',gender:'Female',dob:'2005-11-09',department:'IT',year:'2nd Year',address:'Cambridge, MA',status:'Active',registered:'Dec 15, 2026'},
+{id:4,studentId:'STU-2026-1104',name:'Pradeep',email:'pradeep.1104@studenthub.edu',phone:'+1 (555) 410-1104',gender:'Male',dob:'2004-08-14',department:'ECE',year:'3rd Year',address:'Cambridge, MA',status:'Active',registered:'Dec 14, 2026'},
+{id:5,studentId:'STU-2026-1105',name:'Tanvik',email:'tanvik.1105@studenthub.edu',phone:'+1 (555) 410-1105',gender:'Male',dob:'2005-02-27',department:'EEE',year:'2nd Year',address:'Cambridge, MA',status:'Active',registered:'Dec 13, 2026'},
+{id:6,studentId:'STU-2026-1106',name:'Niharikaa',email:'niharikaa.1106@studenthub.edu',phone:'+1 (555) 410-1106',gender:'Female',dob:'2006-06-05',department:'Mechanical',year:'1st Year',address:'Cambridge, MA',status:'Active',registered:'Dec 12, 2026'},
+{id:7,studentId:'STU-2026-1107',name:'Tara',email:'tara.1107@studenthub.edu',phone:'+1 (555) 410-1107',gender:'Female',dob:'2004-12-16',department:'Civil',year:'3rd Year',address:'Cambridge, MA',status:'Active',registered:'Dec 11, 2026'}];

@@ -1,0 +1,398 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Student — StudentHub</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'lavender-tint': '#EFF0FF',
+        'purple-tint': '#F7EDFF',
+        'sky-tint': '#E3F3FF',
+        'sky-accent': '#2DB7F2',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00154A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1A2B5F',
+        'light-on-primary-container': '#DCE1FF',
+        'light-secondary': '#712EDD',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EBDDFF',
+        'light-on-secondary-container': '#3F008D',
+        'light-tertiary': '#00668A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C4E7FF',
+        'light-on-tertiary-container': '#001E2C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FE',
+        'light-on-background': '#1B1B1F',
+        'light-surface': '#FBF8FE',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F8',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E4E1E7',
+        'light-on-surface': '#1B1B1F',
+        'light-surface-variant': '#E2E1ED',
+        'light-on-surface-variant': '#45464F',
+        'light-outline': '#757680',
+        'light-outline-variant': '#C5C6D1',
+        'light-inverse-surface': '#303034',
+        'light-inverse-on-surface': '#F2F0F5',
+        'light-inverse-primary': '#B5C4FF',
+        'dark-primary': '#B5C4FF',
+        'dark-on-primary': '#1C2D61',
+        'dark-primary-container': '#1A2B5F',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#D3BBFF',
+        'dark-on-secondary': '#3F008D',
+        'dark-secondary-container': '#5D03CA',
+        'dark-on-secondary-container': '#EBDDFF',
+        'dark-tertiary': '#7BD0FF',
+        'dark-on-tertiary': '#00354A',
+        'dark-tertiary-container': '#003246',
+        'dark-on-tertiary-container': '#C4E7FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131317',
+        'dark-on-background': '#E4E1E7',
+        'dark-surface': '#131317',
+        'dark-surface-dim': '#131317',
+        'dark-surface-bright': '#39393D',
+        'dark-surface-container-lowest': '#0D0E12',
+        'dark-surface-container-low': '#1B1B1F',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2E',
+        'dark-surface-container-highest': '#343439',
+        'dark-on-surface': '#E4E1E7',
+        'dark-surface-variant': '#45464F',
+        'dark-on-surface-variant': '#C5C6D1',
+        'dark-outline': '#8F909A',
+        'dark-outline-variant': '#45464F',
+        'dark-inverse-surface': '#E4E1E7',
+        'dark-inverse-on-surface': '#303034',
+        'dark-inverse-primary': '#4C5C92',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-light-on-surface/30 z-30 hidden lg:hidden" onclick="toggleSidebar(false)"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="app-sidebar" class="fixed lg:static inset-y-0 left-0 z-40 w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant/60 flex flex-col justify-between min-h-[1024px] -translate-x-full lg:translate-x-0 transition-transform duration-surface-enter ease-surface-enter" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-6 flex flex-col gap-8">
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary rounded">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display text-headline-sm text-light-primary leading-tight" data-design-text-token="headline-sm">StudentHub</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">College Admin</span>
+          </div>
+        </a>
+
+        <nav aria-label="Main navigation" class="flex flex-col gap-1.5">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-light-on-surface-variant hover:bg-lavender-tint/60 hover:text-light-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="../student-management/StudentManagement.html" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded bg-lavender-tint text-light-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg">Students</span>
+          </a>
+          <a href="../student-registration/StudentRegistration.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-light-on-surface-variant hover:bg-lavender-tint/60 hover:text-light-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_add</span>
+            <span data-design-text-token="label-lg">Add Student</span>
+          </a>
+          <button type="button" onclick="showNotice(&#39;Settings panel opened for Fall 2026 academic term.&#39;)" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-light-on-surface-variant hover:bg-lavender-tint/60 hover:text-light-primary font-label text-label-lg transition-colors duration-state-change text-left w-full">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Settings</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="p-6">
+        <div class="p-4 rounded-md bg-lavender-tint border border-light-outline-variant/40 flex flex-col gap-1">
+          <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Academic Term</span>
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Fall 2026–2027</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Registration Open · 7 Depts</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Navigation Bar -->
+      <header class="h-16 bg-light-surface-container-lowest border-b border-light-outline-variant/60 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4 sticky top-0 z-20">
+        <div class="flex items-center gap-3 flex-1 max-w-md">
+          <button type="button" onclick="toggleSidebar(true)" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-lavender-tint hover:text-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+          <a href="../student-management/StudentManagement.html" class="inline-flex items-center gap-2 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md">Back to Student Management</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-3 sm:gap-4">
+          <button type="button" onclick="showNotice(&#39;4 new student applications awaiting verification.&#39;)" aria-label="Notifications (4 unread)" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface-variant hover:bg-lavender-tint hover:text-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">4</span>
+            </span>
+          </button>
+
+          <div class="h-6 w-px bg-light-outline-variant/60 hidden sm:block"></div>
+
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCN4F7XMnCwcaMfOzrcWmmhQcST_T6Vqr-lLAweMHejya_ttFng3rl9mTY5JKadG6_V25Y7tJDkFX5Qpg3qsyReAkjFKujU7Ik4nKRoXpdO6OadWwoEfhGgGLmRY5EF_Rx8G8CsntYXpjwbmnTZ6YPGFVFkpuAOyTw0986KfdEjSP29COl9tIUuElUdx29Z2lKa-nJ2HMdBx-90o3aGSsMeRMAE-koLffbKiYF4Iz-oubEmR2hD4ob4-w" alt="Brindha S" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant">
+            <div class="hidden sm:flex flex-col">
+              <span class="font-label text-label-md text-light-on-surface leading-tight" data-design-text-token="label-md">Brindha S</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant leading-tight" data-design-text-token="body-sm">Chief Registrar</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-4 sm:p-6 lg:p-8 max-w-[1120px] w-full mx-auto flex flex-col gap-6">
+        <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-light-on-surface" data-design-text-token="display-lg">Edit Student Record</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Updating enrollment details for Yadav · <span class="font-mono text-mono-md text-light-primary">STU-2026-1042</span></p>
+          </div>
+          <a href="../student-profile/StudentProfile.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-lavender-tint transition-colors duration-state-change self-start sm:self-auto">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span>
+            <span data-design-text-token="label-md">View Profile</span>
+          </a>
+        </section>
+
+        <!-- Pre-filled Reusable Edit Form -->
+        <form onsubmit="handleSave(event)" class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 shadow-sm p-6 sm:p-8 flex flex-col gap-8">
+          <!-- Profile Photo -->
+          <section class="flex flex-col sm:flex-row items-start sm:items-center gap-5 pb-6 border-b border-light-outline-variant/50">
+            <img id="edit-photo-preview" src="https://lh3.googleusercontent.com/aida/ALJJyrBPgywx51h_DZ4ONnfP1MNmbJ2hiwQQiOUhet_BPrUdMGea1rzC1MpB0mYyldphwR6eboCIfLGk691VqO-2ieZOFdS8eWrslRDVGWLqNNXpEE7d3ulowXEuCJ2swLfhRlQOGvzv8_WqJqI9eW6NjEfItZUlo5JM_jyrJQRcdMwwxmBIGj0m0BZNFDxB9JPFPtxxM9q6jnQ6p4Sbn3kETt2knmNAz0CN_N0-AMV2Q95jtU-cDXZhrYup" alt="Yadav" class="w-20 h-20 rounded-full object-cover border-2 border-light-outline-variant shrink-0">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Student Photo</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Current ID photo on file. Upload a replacement if needed.</p>
+              <div class="flex flex-wrap items-center gap-3 mt-1">
+                <label class="inline-flex items-center gap-2 px-4 py-2 rounded bg-lavender-tint text-light-primary font-label text-label-md hover:bg-light-primary-container hover:text-light-on-primary cursor-pointer transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_camera</span>
+                  <span data-design-text-token="label-md">Change Photo</span>
+                  <input type="file" accept="image/*" class="sr-only" onchange="previewEditPhoto(event)">
+                </label>
+              </div>
+            </div>
+          </section>
+
+          <!-- Form Fields Grid -->
+          <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Student Full Name <span class="text-light-error">*</span></span>
+              <input type="text" required value="Yadav" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none transition-colors duration-state-change">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Student ID <span class="text-light-error">*</span></span>
+              <input type="text" required value="STU-2026-1042" readonly class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-low border border-light-outline-variant text-body-md font-mono text-light-on-surface-variant focus-visible:ring-2 focus-visible:ring-light-secondary focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Email Address <span class="text-light-error">*</span></span>
+              <input type="email" required value="aarav.sharma@studenthub.edu" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none transition-colors duration-state-change">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Phone Number <span class="text-light-error">*</span></span>
+              <input type="tel" required value="+1 (555) 392-8410" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none transition-colors duration-state-change">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Gender <span class="text-light-error">*</span></span>
+              <select required class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none transition-colors duration-state-change">
+                <option value="Female">Female</option>
+                <option value="Male" selected>Male</option>
+                <option value="Non-binary">Non-binary</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Date of Birth <span class="text-light-error">*</span></span>
+              <input type="date" required value="2005-08-19" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none transition-colors duration-state-change">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Department <span class="text-light-error">*</span></span>
+              <select required class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none transition-colors duration-state-change">
+                <option value="AI &amp; DS" selected>AI &amp; DS</option>
+                <option value="CSE">CSE</option>
+                <option value="IT">IT</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="Mechanical">Mechanical</option>
+                <option value="Civil">Civil</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Academic Year <span class="text-light-error">*</span></span>
+              <select required class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none transition-colors duration-state-change">
+                <option value="1st Year">1st Year</option>
+                <option value="2nd Year" selected>2nd Year</option>
+                <option value="3rd Year">3rd Year</option>
+                <option value="4th Year">4th Year</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5 md:col-span-2">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Address <span class="text-light-error">*</span></span>
+              <textarea rows="3" required class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-secondary/20 focus:outline-none transition-colors duration-state-change">418 University Parkway, Apt 3B, Cambridge, MA 02139</textarea>
+            </label>
+          </section>
+
+          <!-- Footer Actions -->
+          <footer class="pt-6 border-t border-light-outline-variant/50 flex flex-col-reverse sm:flex-row items-stretch sm:items-center justify-end gap-3">
+            <a href="../student-management/StudentManagement.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-lavender-tint transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Cancel</span>
+            </a>
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">save</span>
+              <span data-design-text-token="label-lg">Save Changes</span>
+            </button>
+          </footer>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast Notice -->
+  <div id="toast-notice" role="status" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 px-4 py-3 rounded-md bg-light-primary text-light-on-primary shadow-lg">
+    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+    <span id="toast-message" class="font-body text-body-md" data-design-text-token="body-md"></span>
+  </div>
+
+  <script>
+    function toggleSidebar(open) {
+      const sidebar = document.getElementById('app-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      if (open) {
+        sidebar.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      } else {
+        sidebar.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+    }
+    function previewEditPhoto(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        document.getElementById('edit-photo-preview').src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+    function handleSave(e) {
+      e.preventDefault();
+      showNotice('Changes saved for Yadav (STU-2026-1042).');
+    }
+    function showNotice(msg) {
+      const toast = document.getElementById('toast-notice');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+  </script>
+
+
+</body></html>
